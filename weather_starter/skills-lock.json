@@ -1,0 +1,33 @@
+{
+  "version": 2,
+  "skills": {
+    "agent-browser": {
+      "source": "vercel-labs/agent-browser",
+      "commit": "3f43a2affd9944298104b7bb39d5f241aef85e91",
+      "sourceType": "github",
+      "skillPath": "skills/agent-browser/SKILL.md",
+      "computedHash": "a0dfac7503f69bcf529b2660fc79964064c4f179eb65695904ddc45fc0d99d20"
+    },
+    "grill-me": {
+      "source": "mattpocock/skills",
+      "commit": "adadb05629fd2a12717e1db6b4aa698116b6c3c9",
+      "sourceType": "github",
+      "skillPath": "skills/productivity/grill-me/SKILL.md",
+      "computedHash": "ab1acb9fbd9eaee03da254abb8a8de228d1e7a07475fe959da4a5eefa34ea4b9"
+    },
+    "prd-to-plan": {
+      "source": "https://raw.githubusercontent.com/mattpocock/skills/ab45d5e6e1733b7ae27a0795f2a86418c2d451a0/prd-to-plan/SKILL.md",
+      "sourceUrl": "https://raw.githubusercontent.com/mattpocock/skills/ab45d5e6e1733b7ae27a0795f2a86418c2d451a0/prd-to-plan/SKILL.md",
+      "sourceType": "download",
+      "skillPath": "SKILL.md",
+      "computedHash": "37de5f9ef255bd4fb2b9f1d792d6a3ab0b5348f6679e5151cdac45b6a73d09ad"
+    },
+    "to-spec": {
+      "source": "mattpocock/skills",
+      "commit": "adadb05629fd2a12717e1db6b4aa698116b6c3c9",
+      "sourceType": "github",
+      "skillPath": "skills/engineering/to-spec/SKILL.md",
+      "computedHash": "eb934b5eda9523c7853a2741544bd4721ee1bea471f5a04f8397827f67bdbdda"
+    }
+  }
+}
